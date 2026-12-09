@@ -1,5 +1,6 @@
 import { MockupPage } from "../../src/site";
-import { buildPageMetadata } from "../../src/seo";
+import { JsonLd } from "../../src/JsonLd";
+import { buildBreadcrumbSchema, buildPageMetadata } from "../../src/seo";
 
 export const metadata = buildPageMetadata({
   title: "Mockup Hazırla",
@@ -10,5 +11,15 @@ export const metadata = buildPageMetadata({
 });
 
 export default function Page() {
-  return <MockupPage />;
+  return (
+    <>
+      <JsonLd
+        data={buildBreadcrumbSchema([
+          { name: "Ana Sayfa", path: "/" },
+          { name: "Mockup Hazırla", path: "/mockup-hazirla" }
+        ])}
+      />
+      <MockupPage />
+    </>
+  );
 }

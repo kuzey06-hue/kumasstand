@@ -4,6 +4,7 @@ import {
   buildBreadcrumbSchema,
   buildPageMetadata,
   buildProductSchema,
+  capitalizeTr,
   getSpiderSeoProduct
 } from "../../src/seo";
 
@@ -12,7 +13,7 @@ export function buildSpiderMetadata(slug) {
 
   return buildPageMetadata({
     title: `${product.name} Fiyat ve Özellikleri`,
-    description: `${product.name}, portatif kumaş örümcek stand çözümüdür. ${product.useCase} için uygundur ve etkinliklerde hızlı kurulum avantajı sunar.`,
+    description: `${product.name}, portatif kumaş örümcek stand çözümüdür. ${capitalizeTr(product.useCase)} için uygundur ve etkinliklerde hızlı kurulum avantajı sunar.`,
     path: product.path,
     image: product.image,
     keywords: [

@@ -473,7 +473,7 @@ function Header() {
             </details>
           </div>
         </div>
-        <Link href="/kumas-orumcek-stand">Hakkımızda</Link>
+        <Link href="/hakkimizda">Hakkımızda</Link>
         <Link href="/modeller-olculer">Nasıl Çalışır</Link>
         <Link href="/sss">FAQ</Link>
         <Link href="/mockup-hazirla">Mockup</Link>
@@ -571,7 +571,7 @@ export function BoruPanoListingPage() {
               <article className="listingCard" key={product.slug}>
                 <Link href={`/kumas-boru-pano/${product.slug}`} className="listingImage">
                   <span>PRO</span>
-                  <img src={visuals.gorsel} alt={product.title} />
+                  <img src={visuals.gorsel} alt={product.title} loading="lazy" decoding="async" />
                 </Link>
                 <div className="listingBody">
                   <small>Kumaş Pano</small>
@@ -721,7 +721,7 @@ export function SpiderListingPage() {
             <article className="listingCard" key={product.slug}>
               <Link href={`/kumas-orumcek-stand/${product.slug}`} className="listingImage">
                 <span>PRO</span>
-                <img src={listingImages[index % listingImages.length]} alt={product.title} />
+                <img src={listingImages[index % listingImages.length]} alt={product.title} loading="lazy" decoding="async" />
               </Link>
               <div className="listingBody">
                 <small>Kumaş Örümcek Stand</small>
@@ -830,7 +830,7 @@ function SolutionsGrid() {
           <article className="solutionCard" key={card.title}>
             <div className="solutionImage">
               {card.badge && <span>{card.badge}</span>}
-              <img src={card.image} alt={card.title} />
+              <img src={card.image} alt={card.title} loading="lazy" decoding="async" />
             </div>
             <div className="solutionBody">
               <small>{card.count}</small>
@@ -869,7 +869,7 @@ function PartnerSection() {
   return (
     <section className="partnerSection">
       <div className="partnerVisual">
-        <img src="/product-images/kumas-boru/tum-katlanmis-stand.jpg" alt="Kumaş pano ürün ve kurulum görseli" />
+        <img src="/product-images/kumas-boru/tum-katlanmis-stand.jpg" alt="Kumaş pano ürün ve kurulum görseli" loading="lazy" decoding="async" />
         <div className="visualCaption">
           <span />
           <div>
@@ -934,7 +934,7 @@ function FeaturedProducts() {
         {featuredProducts.map((product) => (
           <article className="featuredCard" key={product.name}>
             <div className="featuredImage">
-              <img src={product.image} alt={product.name} />
+              <img src={product.image} alt={product.name} loading="lazy" decoding="async" />
             </div>
             <div className="featuredBody">
               <small>{product.family}</small>
@@ -984,7 +984,7 @@ function ProcessSection() {
             </div>
 
             <div className="processVisual">
-              <img src={step.image} alt={step.title} />
+              <img src={step.image} alt={step.title} loading="lazy" decoding="async" />
             </div>
           </article>
         ))}
@@ -1014,7 +1014,7 @@ function ComparisonSection() {
           <article className={`compareCard ${index === 0 ? "isPrimary" : ""}`} key={card.title}>
             <div className="compareImage">
               {card.badge && <span>{card.badge}</span>}
-              <img src={card.image} alt={card.title} />
+              <img src={card.image} alt={card.title} loading="lazy" decoding="async" />
             </div>
             <div className="compareBody">
               <h3>{card.title}</h3>
@@ -1104,7 +1104,7 @@ export function BoruPanoPage({ slug = "85x200h" }) {
                   onClick={() => setSelectedImage(src)}
                   aria-label={`Ürün görseli ${index + 1}`}
                 >
-                  <img src={src} alt={`Kumaş pano görseli ${index + 1}`} />
+                  <img src={src} alt={`Kumaş pano görseli ${index + 1}`} loading="lazy" decoding="async" />
                 </button>
               ))}
             </div>
@@ -1298,7 +1298,7 @@ export function SpiderPage({ slug = "3x3" }) {
                   onClick={() => setSelectedImage(src)}
                   aria-label={`Örümcek stand görseli ${index + 1}`}
                 >
-                  <img src={src} alt={`Kumaş örümcek stand görseli ${index + 1}`} />
+                  <img src={src} alt={`Kumaş örümcek stand görseli ${index + 1}`} loading="lazy" decoding="async" />
                 </button>
               ))}
             </div>
@@ -1470,6 +1470,10 @@ export function ModelsPage() {
 
   return (
     <Shell>
+      <section className="pageHead">
+        <p className="kicker">Modeller ve Ölçüler</p>
+        <h1>Kumaş pano ve kumaş örümcek stand ölçüleri.</h1>
+      </section>
       <section className="section modelGrid">
         {models.map(([title, text]) => (
           <article className="modelCard" key={title}>
@@ -1478,6 +1482,25 @@ export function ModelsPage() {
           </article>
         ))}
       </section>
+      <ProcessSection />
+      <QuoteBand />
+    </Shell>
+  );
+}
+
+export function AboutPage() {
+  return (
+    <Shell>
+      <section className="pageHead">
+        <p className="kicker">Hakkımızda</p>
+        <h1>Kumaş pano ve kumaş örümcek stand sistemleri.</h1>
+        <p>
+          KumasStand, Ankara merkezli olarak fuar, etkinlik, showroom ve mağaza alanları için portatif
+          kumaş pano ve kumaş örümcek stand sistemleri sunar. Ürünlerimiz alüminyum iskelet ve likralı
+          kumaş baskıdan oluşur, aletsiz kurulur ve Oxford taşıma çantasıyla taşınır.
+        </p>
+      </section>
+      <Benefits />
       <ProcessSection />
       <QuoteBand />
     </Shell>
@@ -1891,7 +1914,7 @@ function ImageCollage({ images }) {
 function CleanImage({ src, alt }) {
   return (
     <figure className="imageBox">
-      <img src={src} alt={alt} />
+      <img src={src} alt={alt} loading="lazy" decoding="async" />
     </figure>
   );
 }
@@ -1921,7 +1944,7 @@ function Footer() {
         <h3>Ürünler</h3>
         <Link href="/kumas-boru-pano">Kumaş Pano</Link>
         <Link href="/kumas-orumcek-stand">Kumaş Örümcek Stand</Link>
-        <Link href="/modeller-olculer">85x200 Kumaş Pano</Link>
+        <Link href="/kumas-boru-pano/85x200h">85x200 Kumaş Pano</Link>
         <Link href="/kumas-orumcek-stand/3x3">3x3 Kumaş Örümcek Stand</Link>
         <Link href="/kumas-orumcek-stand/3x6">3x6 Kumaş Örümcek Stand</Link>
       </div>
@@ -1929,7 +1952,7 @@ function Footer() {
         <h3>Hızlı Linkler</h3>
         <Link href="/">Ana Sayfa</Link>
         <Link href="/kumas-boru-pano">Ürünler</Link>
-        <Link href="/kumas-orumcek-stand">Hakkımızda</Link>
+        <Link href="/hakkimizda">Hakkımızda</Link>
         <Link href="/modeller-olculer">Nasıl Çalışır</Link>
         <Link href="/sss">SSS</Link>
         <Link href="/iletisim">İletişim</Link>

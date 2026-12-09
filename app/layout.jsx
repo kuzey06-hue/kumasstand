@@ -3,10 +3,6 @@ import { SITE_NAME, SITE_URL, buildPageMetadata } from "../src/seo";
 
 export const metadata = {
   metadataBase: new URL(SITE_URL),
-  title: {
-    default: `${SITE_NAME} | Kumaş Pano ve Kumaş Örümcek Stand`,
-    template: `%s | ${SITE_NAME}`
-  },
   applicationName: SITE_NAME,
   ...buildPageMetadata({
     title: `${SITE_NAME} | Kumaş Pano ve Kumaş Örümcek Stand`,
@@ -22,6 +18,10 @@ export const metadata = {
       "ankara kumaş stand"
     ]
   }),
+  title: {
+    default: `Kumaş Pano ve Kumaş Örümcek Stand | ${SITE_NAME}`,
+    template: `%s | ${SITE_NAME}`
+  },
   robots: {
     index: true,
     follow: true,

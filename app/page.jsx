@@ -6,7 +6,7 @@ import {
   buildWebsiteSchema
 } from "../src/seo";
 
-export const metadata = buildPageMetadata({
+const baseMetadata = buildPageMetadata({
   title: "Kumaş Pano ve Kumaş Örümcek Stand",
   description:
     "Kumaş pano ve kumaş örümcek stand sistemleri için portatif, kurumsal ve teklif odaklı ürün sunumu. Fuar, etkinlik, showroom ve marka alanları için ölçü seçenekleri.",
@@ -19,6 +19,11 @@ export const metadata = buildPageMetadata({
     "portatif reklam standı"
   ]
 });
+
+export const metadata = {
+  ...baseMetadata,
+  title: { absolute: "Kumaş Pano ve Kumaş Örümcek Stand | KumasStand" }
+};
 
 export default function Page() {
   return (

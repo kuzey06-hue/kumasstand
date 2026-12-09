@@ -136,6 +136,10 @@ export const spiderSeoProducts = [
   }
 ];
 
+export function capitalizeTr(text = "") {
+  return text.charAt(0).toLocaleUpperCase("tr-TR") + text.slice(1);
+}
+
 export function absoluteUrl(path = "/") {
   return new URL(path, SITE_URL).toString();
 }
@@ -201,7 +205,7 @@ export function buildOrganizationSchema() {
     name: SITE_NAME,
     url: SITE_URL,
     logo: absoluteUrl("/favicon.ico"),
-    sameAs: ["https://www.instagram.com/", "https://wa.me/905315713333"],
+    sameAs: ["https://wa.me/905315713333"],
     contactPoint: [
       {
         "@type": "ContactPoint",
@@ -243,7 +247,7 @@ export function buildProductSchema(product, category) {
     "@type": "Product",
     name: product.name,
     image: [absoluteUrl(product.image)],
-    description: `${product.name}, ${category} kategorisinde yer alan portatif tanıtım sistemidir. ${product.useCase} için uygundur.`,
+    description: `${product.name}, ${category} kategorisinde yer alan portatif tanıtım sistemidir. ${capitalizeTr(product.useCase)} için uygundur.`,
     brand: {
       "@type": "Brand",
       name: SITE_NAME
@@ -312,6 +316,7 @@ export const staticSeoRoutes = [
   "/modeller-olculer",
   "/sss",
   "/iletisim",
+  "/hakkimizda",
   "/mockup-hazirla",
   "/mockup-hazirla/kumas-pano",
   "/mockup-hazirla/kumas-orumcek-stand"
