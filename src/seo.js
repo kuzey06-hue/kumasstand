@@ -1,12 +1,33 @@
 export const SITE_URL = "https://www.kumasstand.com";
 export const SITE_NAME = "KumasStand";
+export const TARGET_KEYWORDS = [
+  "kumaş stand",
+  "kumaş backdrop",
+  "kumaş boru stand",
+  "kumaş boru pano"
+];
+
+export const BUSINESS_DESCRIPTION =
+  "KumasStand, Ankara merkezli olarak kumaş stand, kumaş backdrop, kumaş boru stand ve kumaş boru pano sistemleri sunar. Alüminyum boru iskelet ve likralı kumaş baskıdan oluşan portatif sistemler fuar, etkinlik, mağaza ve showroom alanlarında kullanılır.";
+
+// Ana sayfa SSS: hem sayfada görünür hem FAQPage şemasında kullanılır.
+export const homeFaqs = [
+  ["Kumaş stand nedir?", "Kumaş stand, alüminyum iskelet üzerine baskılı kumaşın kılıf gibi giydirildiği portatif tanıtım sistemidir. Fuar, etkinlik, mağaza ve showroom alanlarında marka görseli sergilemek için kullanılır; kumaş boru pano ve kumaş örümcek stand en yaygın iki türüdür."],
+  ["Kumaş boru pano ile kumaş boru stand aynı ürün mü?", "Evet. Kumaş boru pano ve kumaş boru stand, 25 mm alüminyum boru profil iskelet üzerine likralı kumaş baskı geçirilen aynı sistemin farklı adlarıdır. 85x200 cm'den 600x243 cm'ye kadar standart ebatlarda üretilir."],
+  ["Kumaş backdrop nedir, nerede kullanılır?", "Kumaş backdrop; basın toplantısı, lansman, fuar ve fotoğraf alanlarında arka plan olarak kullanılan geniş kumaş yüzeydir. Kumaş boru pano veya kumaş örümcek stand iskeletiyle kurulur, kırışmayan gergin bir görünüm verir ve yansıma yapmaz."],
+  ["Kurulum ne kadar sürer?", "Kumaş boru pano geçmeli alüminyum profil sistemiyle ortalama 5-10 dakikada, kumaş örümcek stand ise modeline göre 10-15 dakikada aletsiz kurulur."],
+  ["Baskı değiştirilebilir mi?", "Evet. İskelet aynı kalır, yeni kampanya için yalnızca kumaş baskı yenilenebilir."],
+  ["Dış mekanda kullanılır mı?", "Öncelikli kullanım alanı iç mekandır. Rüzgarsız ve korunaklı dış alanlarda kısa süreli kullanılabilir."],
+  ["Hangi dosya formatı gerekir?", "PDF, AI veya TIFF dosyaları önerilir. Baskı için minimum 100 DPI çözünürlük tercih edilir."]
+];
+
 export const DEFAULT_OG_IMAGE = "/product-images/kumas-boru/400x230cm-gorsel.jpg";
 
 export const boruPanoSeoProducts = [
   {
     slug: "85x200h",
     size: "85x200",
-    name: "85x200 Kumaş Pano",
+    name: "85x200 Kumaş Boru Pano",
     path: "/kumas-boru-pano/85x200h",
     image: "/product-images/kumas-boru/85x200cm-gorsel.jpg",
     useCase: "tekli tanıtım alanları, mağaza içi kampanyalar ve etkinlik girişleri"
@@ -14,7 +35,7 @@ export const boruPanoSeoProducts = [
   {
     slug: "100x200h",
     size: "100x200",
-    name: "100x200 Kumaş Pano",
+    name: "100x200 Kumaş Boru Pano",
     path: "/kumas-boru-pano/100x200h",
     image: "/product-images/kumas-boru/100x200cm-gorsel.jpg",
     useCase: "iç mekan yönlendirme, lansman ve satış noktası sunumları"
@@ -22,7 +43,7 @@ export const boruPanoSeoProducts = [
   {
     slug: "200x200h",
     size: "200x200",
-    name: "200x200 Kumaş Pano",
+    name: "200x200 Kumaş Boru Pano",
     path: "/kumas-boru-pano/200x200h",
     image: "/product-images/kumas-boru/200x200cm-gorsel.jpg",
     useCase: "backdrop, fotoğraf alanı ve fuar stand arka planları"
@@ -30,7 +51,7 @@ export const boruPanoSeoProducts = [
   {
     slug: "300x215",
     size: "300x215",
-    name: "300x215 Kumaş Pano",
+    name: "300x215 Kumaş Boru Pano",
     path: "/kumas-boru-pano/300x215",
     image: "/product-images/kumas-boru/300x215cm-gorsel.jpg",
     useCase: "lansman alanları ve orta genişlikte kurumsal backdrop kurulumları"
@@ -38,7 +59,7 @@ export const boruPanoSeoProducts = [
   {
     slug: "243x243h",
     size: "243x243",
-    name: "243x243 Kumaş Pano",
+    name: "243x243 Kumaş Boru Pano",
     path: "/kumas-boru-pano/243x243h",
     image: "/product-images/kumas-boru/200x200cm-gorsel.jpg",
     useCase: "kare backdrop, fotoğraf çekim alanı ve marka duvarı kullanımları"
@@ -46,7 +67,7 @@ export const boruPanoSeoProducts = [
   {
     slug: "305x243h",
     size: "305x243",
-    name: "305x243 Kumaş Pano",
+    name: "305x243 Kumaş Boru Pano",
     path: "/kumas-boru-pano/305x243h",
     image: "/product-images/kumas-boru/300x230cm-gorsel.jpg",
     useCase: "fuar arkası, seminer sahnesi ve geniş tanıtım yüzeyleri"
@@ -54,7 +75,7 @@ export const boruPanoSeoProducts = [
   {
     slug: "365x243h",
     size: "365x243",
-    name: "365x243 Kumaş Pano",
+    name: "365x243 Kumaş Boru Pano",
     path: "/kumas-boru-pano/365x243h",
     image: "/product-images/kumas-boru/400x230cm-gorsel.jpg",
     useCase: "geniş pano ihtiyacı olan fuar ve lansman kurulumları"
@@ -62,7 +83,7 @@ export const boruPanoSeoProducts = [
   {
     slug: "400x243h",
     size: "400x243",
-    name: "400x243 Kumaş Pano",
+    name: "400x243 Kumaş Boru Pano",
     path: "/kumas-boru-pano/400x243h",
     image: "/product-images/kumas-boru/400x230cm-gorsel.jpg",
     useCase: "sahne arkası, panel alanı ve kurumsal etkinlik backdrop uygulamaları"
@@ -70,7 +91,7 @@ export const boruPanoSeoProducts = [
   {
     slug: "500x243h",
     size: "500x243",
-    name: "500x243 Kumaş Pano",
+    name: "500x243 Kumaş Boru Pano",
     path: "/kumas-boru-pano/500x243h",
     image: "/product-images/kumas-boru/500x230cm-gorsel.jpg",
     useCase: "kurumsal etkinlikler ve büyük ölçekli tanıtım alanları"
@@ -78,7 +99,7 @@ export const boruPanoSeoProducts = [
   {
     slug: "600x243h",
     size: "600x243",
-    name: "600x243 Kumaş Pano",
+    name: "600x243 Kumaş Boru Pano",
     path: "/kumas-boru-pano/600x243h",
     image: "/product-images/kumas-boru/600x230cm-gorsel.jpg",
     useCase: "büyük fuar arka planları, sahne ve geniş backdrop ihtiyaçları"
@@ -135,6 +156,10 @@ export const spiderSeoProducts = [
     useCase: "büyük backdrop, sahne yanı ve lansman arkası kullanımları"
   }
 ];
+
+export function capitalizeTr(text = "") {
+  return text.charAt(0).toLocaleUpperCase("tr-TR") + text.slice(1);
+}
 
 export function absoluteUrl(path = "/") {
   return new URL(path, SITE_URL).toString();
@@ -200,8 +225,10 @@ export function buildOrganizationSchema() {
     "@type": "Organization",
     name: SITE_NAME,
     url: SITE_URL,
+    description: BUSINESS_DESCRIPTION,
+    knowsAbout: TARGET_KEYWORDS,
     logo: absoluteUrl("/favicon.ico"),
-    sameAs: ["https://www.instagram.com/", "https://wa.me/905315713333"],
+    sameAs: ["https://wa.me/905315713333"],
     contactPoint: [
       {
         "@type": "ContactPoint",
@@ -237,13 +264,14 @@ export function buildBreadcrumbSchema(items) {
   };
 }
 
-export function buildProductSchema(product, category) {
+export function buildProductSchema(product, category, alternateNames = []) {
   return {
     "@context": "https://schema.org",
     "@type": "Product",
     name: product.name,
+    ...(alternateNames.length ? { alternateName: alternateNames } : {}),
     image: [absoluteUrl(product.image)],
-    description: `${product.name}, ${category} kategorisinde yer alan portatif tanıtım sistemidir. ${product.useCase} için uygundur.`,
+    description: `${product.name}, ${category} kategorisinde yer alan portatif tanıtım sistemidir. ${capitalizeTr(product.useCase)} için uygundur.`,
     brand: {
       "@type": "Brand",
       name: SITE_NAME
@@ -253,13 +281,13 @@ export function buildProductSchema(product, category) {
   };
 }
 
-export function buildCollectionSchema(name, description, items) {
+export function buildCollectionSchema(name, description, items, path = "/") {
   return {
     "@context": "https://schema.org",
     "@type": "CollectionPage",
     name,
     description,
-    url: absoluteUrl("/"),
+    url: absoluteUrl(path),
     mainEntity: {
       "@type": "ItemList",
       itemListElement: items.map((item, index) => ({
@@ -276,14 +304,17 @@ export function buildFaqSchema(questions) {
   return {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    mainEntity: questions.map((item) => ({
-      "@type": "Question",
-      name: item.question,
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: item.answer
-      }
-    }))
+    mainEntity: questions.map((item) => {
+      const [question, answer] = Array.isArray(item) ? item : [item.question, item.answer];
+      return {
+        "@type": "Question",
+        name: question,
+        acceptedAnswer: {
+          "@type": "Answer",
+          text: answer
+        }
+      };
+    })
   };
 }
 
@@ -293,6 +324,10 @@ export function buildLocalBusinessSchema() {
     "@type": "LocalBusiness",
     name: SITE_NAME,
     url: SITE_URL,
+    description: BUSINESS_DESCRIPTION,
+    image: absoluteUrl(DEFAULT_OG_IMAGE),
+    areaServed: { "@type": "Country", name: "Türkiye" },
+    knowsAbout: TARGET_KEYWORDS,
     telephone: "+90 531 571 33 33",
     address: {
       "@type": "PostalAddress",
@@ -312,6 +347,7 @@ export const staticSeoRoutes = [
   "/modeller-olculer",
   "/sss",
   "/iletisim",
+  "/hakkimizda",
   "/mockup-hazirla",
   "/mockup-hazirla/kumas-pano",
   "/mockup-hazirla/kumas-orumcek-stand"

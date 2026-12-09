@@ -3,25 +3,25 @@ import { SITE_NAME, SITE_URL, buildPageMetadata } from "../src/seo";
 
 export const metadata = {
   metadataBase: new URL(SITE_URL),
-  title: {
-    default: `${SITE_NAME} | Kumaş Pano ve Kumaş Örümcek Stand`,
-    template: `%s | ${SITE_NAME}`
-  },
   applicationName: SITE_NAME,
   ...buildPageMetadata({
-    title: `${SITE_NAME} | Kumaş Pano ve Kumaş Örümcek Stand`,
+    title: `Kumaş Stand, Kumaş Backdrop ve Kumaş Boru Pano | ${SITE_NAME}`,
     description:
-      "Kumaş pano ve kumaş örümcek stand çözümleri için portatif, hafif, aletsiz kurulan ve etkinlik odaklı profesyonel tanıtım sistemleri.",
+      "Kumaş stand, kumaş backdrop, kumaş boru stand ve kumaş boru pano sistemleri; fuar, etkinlik ve mağaza alanları için portatif, aletsiz kurulan tanıtım çözümleri.",
     path: "/",
     keywords: [
-      "kumaş pano",
+      "kumaş stand",
+      "kumaş backdrop",
+      "kumaş boru stand",
+      "kumaş boru pano",
       "kumaş örümcek stand",
-      "portatif stand",
-      "fuar backdrop",
-      "boru pano",
       "ankara kumaş stand"
     ]
   }),
+  title: {
+    default: `Kumaş Stand, Kumaş Backdrop ve Kumaş Boru Pano | ${SITE_NAME}`,
+    template: `%s | ${SITE_NAME}`
+  },
   robots: {
     index: true,
     follow: true,

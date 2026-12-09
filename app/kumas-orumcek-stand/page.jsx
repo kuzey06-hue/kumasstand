@@ -7,16 +7,17 @@ import {
 } from "../../src/seo";
 
 export const metadata = buildPageMetadata({
-  title: "Kumaş Örümcek Stand Modelleri",
+  title: "Kumaş Örümcek Stand ve Kumaş Backdrop Modelleri",
   description:
-    "3x1, 3x2, 3x3, 3x4, 3x5 ve 3x6 kumaş örümcek stand modellerini inceleyin. Fuar, etkinlik ve backdrop kullanımına uygun portatif sistemler.",
+    "3x1'den 3x6'ya kumaş örümcek stand modelleri: fuar, lansman ve fotoğraf alanları için katlanır iskeletli, geniş yüzeyli portatif kumaş backdrop sistemleri.",
   path: "/kumas-orumcek-stand",
   image: "/product-images/stand-200-4.jpg",
   keywords: [
     "kumaş örümcek stand",
-    "örümcek stand modelleri",
-    "fuar backdrop standı",
-    "portatif örümcek stand"
+    "kumaş backdrop",
+    "kumaş stand",
+    "fuar backdrop",
+    "örümcek stand"
   ]
 });
 
@@ -25,9 +26,10 @@ export default function Page() {
     <>
       <JsonLd
         data={buildCollectionSchema(
-          "Kumaş Örümcek Stand Modelleri",
-          "Fuar ve etkinlik kullanımı için kumaş örümcek stand çözümleri.",
-          spiderSeoProducts
+          "Kumaş Örümcek Stand ve Kumaş Backdrop Modelleri",
+          "Fuar, lansman ve fotoğraf alanları için katlanır iskeletli kumaş backdrop ve kumaş stand sistemleri.",
+          spiderSeoProducts,
+          "/kumas-orumcek-stand"
         )}
       />
       <SpiderListingPage />

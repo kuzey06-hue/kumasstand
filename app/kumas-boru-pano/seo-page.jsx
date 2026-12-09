@@ -4,6 +4,7 @@ import {
   buildBreadcrumbSchema,
   buildPageMetadata,
   buildProductSchema,
+  capitalizeTr,
   getBoruPanoSeoProduct
 } from "../../src/seo";
 
@@ -11,15 +12,16 @@ export function buildBoruPanoMetadata(slug) {
   const product = getBoruPanoSeoProduct(slug);
 
   return buildPageMetadata({
-    title: `${product.name} Fiyat ve Özellikleri`,
-    description: `${product.name} modeli; portatif, aletsiz kurulum odaklı kumaş pano çözümüdür. ${product.useCase} için uygundur.`,
+    title: `${product.name} Özellikleri ve Fiyat Teklifi`,
+    description: `${product.name} (kumaş boru stand): 25 mm alüminyum boru iskelet ve likralı kumaş baskılı, aletsiz kurulan portatif backdrop. ${capitalizeTr(product.useCase)} için uygundur.`,
     path: product.path,
     image: product.image,
     keywords: [
-      product.name.toLowerCase(),
-      "kumaş pano fiyatı",
-      "kumaş pano özellikleri",
-      "backdrop stand"
+      product.name.toLocaleLowerCase("tr-TR"),
+      `${product.size} kumaş boru stand`,
+      "kumaş boru pano",
+      "kumaş boru stand",
+      "kumaş backdrop"
     ],
     type: "article"
   });
@@ -30,11 +32,11 @@ export function BoruPanoSeoPage({ slug }) {
 
   return (
     <>
-      <JsonLd data={buildProductSchema(product, "Kumaş Pano")} />
+      <JsonLd data={buildProductSchema(product, "Kumaş Boru Pano", [`${product.size} Kumaş Boru Stand`, `${product.size} Kumaş Pano`, `${product.size} Kumaş Backdrop`])} />
       <JsonLd
         data={buildBreadcrumbSchema([
           { name: "Ana Sayfa", path: "/" },
-          { name: "Kumaş Pano", path: "/kumas-boru-pano" },
+          { name: "Kumaş Boru Pano", path: "/kumas-boru-pano" },
           { name: product.name, path: product.path }
         ])}
       />

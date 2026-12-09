@@ -3,28 +3,36 @@ import { JsonLd } from "../src/JsonLd";
 import {
   buildOrganizationSchema,
   buildPageMetadata,
-  buildWebsiteSchema
+  buildFaqSchema,
+  buildWebsiteSchema,
+  homeFaqs
 } from "../src/seo";
 
-export const metadata = buildPageMetadata({
-  title: "Kumaş Pano ve Kumaş Örümcek Stand",
+const baseMetadata = buildPageMetadata({
+  title: "Kumaş Stand, Kumaş Backdrop ve Kumaş Boru Pano",
   description:
-    "Kumaş pano ve kumaş örümcek stand sistemleri için portatif, kurumsal ve teklif odaklı ürün sunumu. Fuar, etkinlik, showroom ve marka alanları için ölçü seçenekleri.",
+    "Kumaş stand, kumaş backdrop, kumaş boru stand ve kumaş boru pano sistemleri. Fuar, etkinlik ve mağaza için alüminyum iskeletli, aletsiz kurulan portatif çözümler. Ankara.",
   path: "/",
   keywords: [
-    "kumaş pano",
-    "kumaş örümcek stand",
-    "kumaş stand sistemleri",
-    "fuar stand backdrop",
-    "portatif reklam standı"
+    "kumaş stand",
+    "kumaş backdrop",
+    "kumaş boru stand",
+    "kumaş boru pano",
+    "kumaş örümcek stand"
   ]
 });
+
+export const metadata = {
+  ...baseMetadata,
+  title: { absolute: "Kumaş Stand, Kumaş Backdrop ve Kumaş Boru Pano | KumasStand" }
+};
 
 export default function Page() {
   return (
     <>
       <JsonLd data={buildWebsiteSchema()} />
       <JsonLd data={buildOrganizationSchema()} />
+      <JsonLd data={buildFaqSchema(homeFaqs)} />
       <HomePage />
     </>
   );

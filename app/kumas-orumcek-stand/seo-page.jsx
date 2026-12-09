@@ -4,6 +4,7 @@ import {
   buildBreadcrumbSchema,
   buildPageMetadata,
   buildProductSchema,
+  capitalizeTr,
   getSpiderSeoProduct
 } from "../../src/seo";
 
@@ -11,15 +12,16 @@ export function buildSpiderMetadata(slug) {
   const product = getSpiderSeoProduct(slug);
 
   return buildPageMetadata({
-    title: `${product.name} Fiyat ve Özellikleri`,
-    description: `${product.name}, portatif kumaş örümcek stand çözümüdür. ${product.useCase} için uygundur ve etkinliklerde hızlı kurulum avantajı sunar.`,
+    title: `${product.name} Özellikleri ve Fiyat Teklifi`,
+    description: `${product.name} (${product.size} cm), katlanır iskeletli portatif kumaş backdrop ve kumaş stand sistemidir. ${capitalizeTr(product.useCase)} için uygundur, 10-15 dakikada aletsiz kurulur.`,
     path: product.path,
     image: product.image,
     keywords: [
-      product.name.toLowerCase(),
-      "kumaş örümcek stand fiyatı",
-      "örümcek stand özellikleri",
-      "fuar stand backdrop"
+      product.name.toLocaleLowerCase("tr-TR"),
+      "kumaş örümcek stand",
+      "kumaş backdrop",
+      "kumaş stand",
+      "fuar backdrop"
     ],
     type: "article"
   });
@@ -30,7 +32,7 @@ export function SpiderSeoPage({ slug }) {
 
   return (
     <>
-      <JsonLd data={buildProductSchema(product, "Kumaş Örümcek Stand")} />
+      <JsonLd data={buildProductSchema(product, "Kumaş Örümcek Stand", [`${product.slug} Kumaş Backdrop`, `${product.slug} Kumaş Stand`])} />
       <JsonLd
         data={buildBreadcrumbSchema([
           { name: "Ana Sayfa", path: "/" },
