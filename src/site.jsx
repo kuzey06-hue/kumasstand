@@ -1959,7 +1959,7 @@ function Footer() {
       </div>
       <div>
         <h3>İletişim</h3>
-        <p>İvedik OSB / ANKARA</p>
+        <p>Zübeyde Hanım Mah. Kazım Karabekir Cad. No:91/89 Altındağ / ANKARA</p>
         <a href="tel:+905315713333">0531 571 33 33</a>
         <a href="tel:+903126667224">0312 666 72 24</a>
         <a href="mailto:info@kumasstand.com">info@kumasstand.com</a>

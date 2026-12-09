@@ -12,7 +12,7 @@ export function buildBoruPanoMetadata(slug) {
   const product = getBoruPanoSeoProduct(slug);
 
   return buildPageMetadata({
-    title: `${product.name} Fiyat ve Özellikleri`,
+    title: `${product.name} Özellikleri ve Fiyat Teklifi`,
     description: `${product.name} modeli; portatif, aletsiz kurulum odaklı kumaş pano çözümüdür. ${capitalizeTr(product.useCase)} için uygundur.`,
     path: product.path,
     image: product.image,

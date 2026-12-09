@@ -12,7 +12,7 @@ export function buildSpiderMetadata(slug) {
   const product = getSpiderSeoProduct(slug);
 
   return buildPageMetadata({
-    title: `${product.name} Fiyat ve Özellikleri`,
+    title: `${product.name} Özellikleri ve Fiyat Teklifi`,
     description: `${product.name}, portatif kumaş örümcek stand çözümüdür. ${capitalizeTr(product.useCase)} için uygundur ve etkinliklerde hızlı kurulum avantajı sunar.`,
     path: product.path,
     image: product.image,
