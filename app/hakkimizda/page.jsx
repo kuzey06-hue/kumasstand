@@ -9,9 +9,9 @@ import {
 export const metadata = buildPageMetadata({
   title: "Hakkımızda",
   description:
-    "KumasStand; fuar, etkinlik, showroom ve mağaza alanları için portatif kumaş pano ve kumaş örümcek stand sistemleri sunan Ankara merkezli bir markadır.",
+    "KumasStand; fuar, etkinlik, showroom ve mağaza alanları için kumaş stand, kumaş backdrop, kumaş boru stand ve kumaş boru pano sistemleri sunan Ankara merkezli bir markadır.",
   path: "/hakkimizda",
-  keywords: ["kumasstand", "kumaş stand ankara", "kumaş pano üreticisi"]
+  keywords: ["kumasstand", "kumaş stand ankara", "kumaş boru pano üreticisi", "kumaş backdrop"]
 });
 
 export default function Page() {

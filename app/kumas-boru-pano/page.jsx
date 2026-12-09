@@ -7,16 +7,17 @@ import {
 } from "../../src/seo";
 
 export const metadata = buildPageMetadata({
-  title: "Kumaş Pano Modelleri",
+  title: "Kumaş Boru Pano ve Kumaş Boru Stand Modelleri",
   description:
-    "85x200, 100x200, 200x200, 300x215 ve geniş ebat kumaş pano modellerini inceleyin. Oxford çantalı, aletsiz kurulan portatif kumaş pano çözümleri.",
+    "85x200'den 600x243'e 10 ebat kumaş boru pano (kumaş boru stand) modeli. 25 mm alüminyum boru iskelet, likralı kumaş baskı, Oxford çanta; fuar ve backdrop için aletsiz kurulum.",
   path: "/kumas-boru-pano",
   image: "/product-images/kumas-boru/400x230cm-gorsel.jpg",
   keywords: [
-    "kumaş pano modelleri",
-    "boru pano",
-    "backdrop pano",
-    "kumaş pano fiyat teklifi"
+    "kumaş boru pano",
+    "kumaş boru stand",
+    "kumaş backdrop",
+    "kumaş stand",
+    "kumaş pano"
   ]
 });
 
@@ -25,9 +26,10 @@ export default function Page() {
     <>
       <JsonLd
         data={buildCollectionSchema(
-          "Kumaş Pano Modelleri",
-          "Portatif kumaş pano ve backdrop modelleri.",
-          boruPanoSeoProducts
+          "Kumaş Boru Pano ve Kumaş Boru Stand Modelleri",
+          "Alüminyum boru iskeletli, likralı kumaş baskılı portatif kumaş boru pano ve kumaş backdrop modelleri.",
+          boruPanoSeoProducts,
+          "/kumas-boru-pano"
         )}
       />
       <BoruPanoListingPage />

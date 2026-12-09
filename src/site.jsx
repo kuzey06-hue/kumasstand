@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
+import { homeFaqs } from "./seo";
 
 export const whatsappUrl =
   "https://wa.me/905315713333?text=Merhaba%2C%20kumasstand.com%20%C3%BCzerinden%20kuma%C5%9F%20stand%20teklifi%20almak%20istiyorum.";
@@ -27,10 +28,10 @@ const spiderImages = [
 ];
 
 const gallery = [
-  ["/product-images/kumas-boru/85x200cm-gorsel.jpg", "85x200 Kumaş Pano", "Tekli tanıtım noktaları ve mağaza içi kampanya alanları için."],
-  ["/product-images/kumas-boru/200x200cm-gorsel.jpg", "200x200 Kumaş Pano", "Backdrop, fuar arkası ve marka fotoğraf alanları için."],
+  ["/product-images/kumas-boru/85x200cm-gorsel.jpg", "85x200 Kumaş Boru Pano", "Tekli tanıtım noktaları ve mağaza içi kampanya alanları için."],
+  ["/product-images/kumas-boru/200x200cm-gorsel.jpg", "200x200 Kumaş Boru Pano", "Backdrop, fuar arkası ve marka fotoğraf alanları için."],
   ["/product-images/kumas-boru/400x230cm-iskelet.jpg", "Kurulum Detayları", "Alüminyum profil, likralı kumaş ve geçmeli sistem detayları."],
-  ["/product-images/kumas-boru/600x230cm-gorsel.jpg", "Geniş Kumaş Pano", "Lansman, seminer ve sahne arkası kullanımları için."]
+  ["/product-images/kumas-boru/600x230cm-gorsel.jpg", "Geniş Kumaş Boru Pano", "Lansman, seminer ve sahne arkası kullanımları için."]
 ];
 const boruPanoSizes = [
   "85x200H",
@@ -48,7 +49,7 @@ const boruPanoSizes = [
 const boruPanoProducts = boruPanoSizes.map((size) => ({
   slug: size.toLowerCase(),
   size,
-  title: `${displayBoruSize(size)} Kumaş Pano`,
+  title: `${displayBoruSize(size)} Kumaş Boru Pano`,
   bag: "Oxford çanta"
 }));
 
@@ -146,8 +147,8 @@ const solutionCards = [
   {
     badge: "Popüler",
     count: "85x200",
-    title: "Kumaş Pano",
-    text: "Likralı kumaş, 25 mm alüminyum profil ve transfer baskı ile pratik tanıtım standı.",
+    title: "Kumaş Boru Pano",
+    text: "Kumaş boru stand olarak da bilinir: likralı kumaş, 25 mm alüminyum boru ve transfer baskı.",
     image: "/product-images/kumas-boru/85x200cm-gorsel.jpg",
     href: "/kumas-boru-pano"
   },
@@ -155,14 +156,14 @@ const solutionCards = [
     badge: "Geniş Yüzey",
     count: "200x200",
     title: "Kumaş Örümcek Stand",
-    text: "Fuar, etkinlik ve marka backdrop alanları için geniş yüzeyli portatif sistem.",
+    text: "Fuar, etkinlik ve fotoğraf alanları için geniş yüzeyli portatif kumaş backdrop.",
     image: "/product-images/stand-200-1.jpg",
     href: "/kumas-orumcek-stand"
   },
   {
     count: "Özel",
     title: "Ebat Seçenekleri",
-    text: "85x200'den 600x243'e kadar Oxford çantalı kumaş pano ebatları.",
+    text: "85x200'den 600x243'e kadar Oxford çantalı kumaş boru pano ebatları.",
     image: "/product-images/kumas-boru/600x230cm-gorsel.jpg",
     href: "/modeller-olculer"
   },
@@ -201,8 +202,8 @@ const partnerFeatures = [
 
 const featuredProducts = [
   {
-    family: "Kumaş Pano",
-    name: "85x200 Kumaş Pano",
+    family: "Kumaş Boru Pano",
+    name: "85x200 Kumaş Boru Pano",
     sizes: ["85x200", "100x200", "200x200"],
     image: "/product-images/kumas-boru/85x200cm-gorsel.jpg",
     href: "/kumas-boru-pano"
@@ -215,7 +216,7 @@ const featuredProducts = [
     href: "/kumas-orumcek-stand"
   },
   {
-    family: "Kumaş Pano",
+    family: "Kumaş Boru Pano",
     name: "Kurulumlu Boru Pano",
     sizes: ["300x215", "243x243", "305x243"],
     image: "/product-images/kumas-boru/300x230cm-gorsel.jpg",
@@ -278,7 +279,7 @@ const processSteps = [
 
 const comparisonCards = [
   {
-    title: "Kumaş Pano",
+    title: "Kumaş Boru Pano",
     image: "/product-images/kumas-boru/200x200cm-gorsel.jpg",
     badge: "Modern",
     points: [
@@ -304,16 +305,16 @@ const comparisonCards = [
   }
 ];
 const boruSizeRows = [
-  ["85x200 Kumaş Pano", "85x200H", "Tekli tanıtım", "Oxford çanta"],
-  ["100x200 Kumaş Pano", "100x200H", "Mağaza içi", "Oxford çanta"],
-  ["200x200 Kumaş Pano", "200x200H", "Backdrop", "Oxford çanta"],
-  ["300x215 Kumaş Pano", "300x215", "Lansman alanı", "Oxford çanta"],
-  ["243x243 Kumaş Pano", "243x243H", "Kare backdrop", "Oxford çanta"],
-  ["305x243 Kumaş Pano", "305x243H", "Fuar arkası", "Oxford çanta"],
-  ["365x243 Kumaş Pano", "365x243H", "Geniş pano", "Oxford çanta"],
-  ["400x243 Kumaş Pano", "400x243H", "Sahne arkası", "Oxford çanta"],
-  ["500x243 Kumaş Pano", "500x243H", "Kurumsal etkinlik", "Oxford çanta"],
-  ["600x243 Kumaş Pano", "600x243H", "Büyük backdrop", "Oxford çanta"]
+  ["85x200 Kumaş Boru Pano", "85x200H", "Tekli tanıtım", "Oxford çanta"],
+  ["100x200 Kumaş Boru Pano", "100x200H", "Mağaza içi", "Oxford çanta"],
+  ["200x200 Kumaş Boru Pano", "200x200H", "Backdrop", "Oxford çanta"],
+  ["300x215 Kumaş Boru Pano", "300x215", "Lansman alanı", "Oxford çanta"],
+  ["243x243 Kumaş Boru Pano", "243x243H", "Kare backdrop", "Oxford çanta"],
+  ["305x243 Kumaş Boru Pano", "305x243H", "Fuar arkası", "Oxford çanta"],
+  ["365x243 Kumaş Boru Pano", "365x243H", "Geniş pano", "Oxford çanta"],
+  ["400x243 Kumaş Boru Pano", "400x243H", "Sahne arkası", "Oxford çanta"],
+  ["500x243 Kumaş Boru Pano", "500x243H", "Kurumsal etkinlik", "Oxford çanta"],
+  ["600x243 Kumaş Boru Pano", "600x243H", "Büyük backdrop", "Oxford çanta"]
 ];
 
 const boruFeatureCards = [
@@ -349,7 +350,7 @@ const spiderUsageCards = [
 ];
 
 const boruSpecs = [
-  ["Ürün adı", "85x200 Kumaş Pano"],
+  ["Ürün adı", "85x200 Kumaş Boru Pano"],
   ["Ölçü", "85x200"],
   ["Profil", "25 mm alüminyum profil, geçmeli sistem"],
   ["Kumaş", "Likralı, elastik ve gergin yüzeyli kumaş"],
@@ -369,17 +370,11 @@ const boruAdvantages = [
   ["Yenilenebilir kumaş", "Kampanya değiştiğinde iskelet korunur, yalnızca baskılı kumaş yenilenebilir."]
 ];
 
-const faqs = [
-  ["85x200 kumaş pano ölçüsü nedir?", "85x200 modeli tekli tanıtım alanları için kullanılan Oxford çantalı kumaş pano ölçüsüdür."],
-  ["Kurulum ne kadar sürer?", "Geçmeli alüminyum profil sistemiyle ortalama 5-10 dakika içinde kurulabilir."],
-  ["Baskı değiştirilebilir mi?", "Evet. İskelet aynı kalır, yeni kampanya için yalnızca kumaş baskı yenilenebilir."],
-  ["Dış mekanda kullanılır mı?", "Öncelikli kullanım alanı iç mekandır. Rüzgarsız ve korunaklı dış alanlarda kısa süreli kullanılabilir."],
-  ["Hangi dosya formatı gerekir?", "PDF, AI veya TIFF dosyaları önerilir. Baskı için minimum 100 DPI çözünürlük tercih edilir."]
-];
+const faqs = homeFaqs;
 
 const tickerItems = [
-  ["Kumaş Pano", "85x200 - 600x243 Oxford çantalı ebatlar"],
-  ["Kumaş Örümcek Stand", "Geniş yüzeyli marka backdrop"],
+  ["Kumaş Boru Pano", "85x200 - 600x243 Oxford çantalı ebatlar"],
+  ["Kumaş Backdrop", "Geniş yüzeyli marka arka planı"],
   ["Özel Ebat", "Projeye göre ölçü planlama"],
   ["Likralı Kumaş", "Gergin ve pürüzsüz yüzey"],
   ["Transfer Baskı", "Canlı renk, temiz görünüm"],
@@ -404,11 +399,11 @@ function getBoruMockupSurface(size) {
 const boruMockupProducts = boruPanoProducts.map((product) => ({
   id: `boru-${product.slug}`,
   title: product.title,
-  type: "Kumaş Pano",
+  type: "Kumaş Boru Pano",
   group: "boru",
   image: getBoruMockupImage(product.size),
   surface: getBoruMockupSurface(product.size),
-  note: `${displayBoruSize(product.size)} boş kumaş pano mockup yüzeyi`
+  note: `${displayBoruSize(product.size)} boş kumaş boru pano mockup yüzeyi`
 }));
 
 const spiderMockupProducts = spiderProducts.map((product) => ({
@@ -446,9 +441,9 @@ function Header() {
           <Link href="/kumas-boru-pano">Ürünler</Link>
           <div className="dropdownPanel">
             <details className="dropdownAccordion">
-              <summary>Kumaş Pano</summary>
+              <summary>Kumaş Boru Pano</summary>
               <div className="dropdownGroup">
-                <Link className="dropdownTitle" href="/kumas-boru-pano">Tüm Kumaş Panolar</Link>
+                <Link className="dropdownTitle" href="/kumas-boru-pano">Tüm Kumaş Boru Panolar</Link>
                 <div className="dropdownModels">
                   {boruPanoProducts.map((product) => (
                     <Link href={`/kumas-boru-pano/${product.slug}`} key={product.slug}>
@@ -493,11 +488,11 @@ export function HomePage() {
     <Shell>
       <section className="homeHero">
         <div className="heroInner">
-          <p className="heroBadge">Türkiye'nin kumaş stand çözümleri</p>
-          <h1>Kumaş Stand <span>Sistemleriyle</span> Markanı Öne Çıkar</h1>
+          <p className="heroBadge">Kumaş stand · Kumaş backdrop · Kumaş boru pano</p>
+          <h1>Kumaş Stand ve <span>Kumaş Backdrop</span> Sistemleri</h1>
           <p>
-            Kur, taşı, yeniden kullan. Profesyonel fuar ve etkinlik alanlarında markanı
-            temiz, portatif ve güçlü bir sunumla göster.
+            Kumaş boru pano, kumaş boru stand ve kumaş örümcek stand modelleriyle fuar, etkinlik
+            ve mağaza alanlarında markanı temiz, portatif ve yeniden kullanılabilir bir sunumla göster.
           </p>
           <div className="heroButtons">
             <Link className="heroPrimary" href="/iletisim">Teklif Al</Link>
@@ -533,13 +528,14 @@ export function BoruPanoListingPage() {
             <div className="breadcrumb seriesBreadcrumb">
               <Link href="/">Ana Sayfa</Link>
               <span>›</span>
-              <strong>Kumaş Pano</strong>
+              <strong>Kumaş Boru Pano</strong>
             </div>
-            <p className="darkKicker">En çok tercih edilen seri</p>
-            <h1>Kumaş Pano <span>Sistemleri</span></h1>
+            <p className="darkKicker">En çok tercih edilen kumaş stand serisi</p>
+            <h1>Kumaş Boru Pano <span>ve Kumaş Boru Stand</span></h1>
             <p>
-              25 mm alüminyum profil, likralı kumaş baskı ve Oxford taşıma çantasıyla
-              fuar, mağaza, etkinlik ve lansman alanları için portatif kumaş pano çözümleri.
+              Kumaş boru pano (kumaş boru stand), 25 mm alüminyum boru iskelet üzerine likralı kumaş
+              baskının kılıf gibi geçirildiği portatif bir kumaş backdrop sistemidir. Oxford taşıma
+              çantasıyla fuar, mağaza, etkinlik ve lansman alanlarında aletsiz kurulur.
             </p>
             <div className="seriesActions">
               <Link href="/iletisim">Teklif Al</Link>
@@ -560,7 +556,7 @@ export function BoruPanoListingPage() {
       <section className="sizeShowcase">
         <div className="sizeShowcaseHead">
           <h2>Boyut Seçenekleri</h2>
-          <p>İhtiyacınıza en uygun kumaş pano ölçüsünü seçin. Tüm modeller baskı ve sistem olarak tekliflendirilebilir.</p>
+          <p>İhtiyacınıza en uygun kumaş boru pano ölçüsünü seçin. Tüm modeller baskı ve sistem olarak tekliflendirilebilir.</p>
         </div>
         <div className="listingGrid">
           {boruPanoProducts.map((product) => {
@@ -574,7 +570,7 @@ export function BoruPanoListingPage() {
                   <img src={visuals.gorsel} alt={product.title} loading="lazy" decoding="async" />
                 </Link>
                 <div className="listingBody">
-                  <small>Kumaş Pano</small>
+                  <small>Kumaş Boru Pano</small>
                   <h3>{product.title}</h3>
                   <p>{width} cm x {height} cm ölçü, Oxford çanta dahil portatif sistem.</p>
                   <div className="listingSpecs">
@@ -596,7 +592,7 @@ export function BoruPanoListingPage() {
 
       <section className="seriesInfo">
         <div className="seriesInfoHead">
-          <h2>Kumaş Pano Özellikleri</h2>
+          <h2>Kumaş Boru Pano Özellikleri</h2>
           <p>Her boyutta aynı pratik kurulum ve temiz kumaş yüzey standardı.</p>
         </div>
         <div className="seriesFeatureGrid">
@@ -611,7 +607,7 @@ export function BoruPanoListingPage() {
 
         <div className="seriesInfoHead compact">
           <h2>Kullanım Alanları</h2>
-          <p>Kumaş pano hangi alanlarda kullanılır?</p>
+          <p>Kumaş boru pano hangi alanlarda kullanılır?</p>
         </div>
         <div className="seriesUsageGrid">
           {boruUsageCards.map(([title, text], index) => (
@@ -689,11 +685,12 @@ export function SpiderListingPage() {
               <span>›</span>
               <strong>Kumaş Örümcek Stand</strong>
             </div>
-            <p className="darkKicker">Taşınabilir backdrop serisi</p>
-            <h1>Kumaş Örümcek <span>Stand Sistemleri</span></h1>
+            <p className="darkKicker">Taşınabilir kumaş backdrop serisi</p>
+            <h1>Kumaş Örümcek Stand <span>ve Kumaş Backdrop</span></h1>
             <p>
-              Katlanabilir makaslı iskelet, stretch kumaş baskı ve Oxford taşıma çantasıyla
-              fuar, lansman, seminer ve kurumsal fotoğraf alanları için geniş yüzeyli backdrop çözümü.
+              Kumaş örümcek stand; katlanabilir makaslı iskelet, stretch kumaş baskı ve Oxford taşıma
+              çantasıyla fuar, lansman, seminer ve kurumsal fotoğraf alanları için geniş yüzeyli bir
+              kumaş backdrop ve kumaş stand çözümüdür.
             </p>
             <div className="seriesActions">
               <Link href="/iletisim">Teklif Al</Link>
@@ -821,7 +818,7 @@ function SolutionsGrid() {
         <p className="pillKicker">Ürün kategorileri</p>
         <h2>Tüm Kumaş Stand Çözümleri, Tek Odak</h2>
         <p>
-          Fuar, etkinlik, mağaza ve kurumsal sunum alanları için kumaş pano,
+          Fuar, etkinlik, mağaza ve kurumsal sunum alanları için kumaş boru pano,
           kumaş örümcek stand ve ölçü seçenekleri.
         </p>
       </div>
@@ -869,12 +866,12 @@ function PartnerSection() {
   return (
     <section className="partnerSection">
       <div className="partnerVisual">
-        <img src="/product-images/kumas-boru/tum-katlanmis-stand.jpg" alt="Kumaş pano ürün ve kurulum görseli" loading="lazy" decoding="async" />
+        <img src="/product-images/kumas-boru/tum-katlanmis-stand.jpg" alt="Kumaş boru pano ürün ve kurulum görseli" loading="lazy" decoding="async" />
         <div className="visualCaption">
           <span />
           <div>
             <strong>Kumaş Stand Uzmanlığı</strong>
-            <small>Boru pano, örümcek stand ve özel ölçü çözümleri</small>
+            <small>Kumaş boru pano, kumaş backdrop ve özel ölçü çözümleri</small>
           </div>
         </div>
       </div>
@@ -1006,7 +1003,7 @@ function ComparisonSection() {
     <section className="compareSection">
       <div className="compareHead">
         <p className="pillKicker">Karşılaştırma</p>
-        <h2>Kumaş Pano vs <span>Kumaş Örümcek Stand</span></h2>
+        <h2>Kumaş Boru Pano vs <span>Kumaş Örümcek Stand</span></h2>
         <p>Hangi sistemin hangi kullanım için daha doğru olduğunu hızlıca görün.</p>
       </div>
       <div className="compareGrid">
@@ -1104,20 +1101,21 @@ export function BoruPanoPage({ slug = "85x200h" }) {
                   onClick={() => setSelectedImage(src)}
                   aria-label={`Ürün görseli ${index + 1}`}
                 >
-                  <img src={src} alt={`Kumaş pano görseli ${index + 1}`} loading="lazy" decoding="async" />
+                  <img src={src} alt={`Kumaş boru pano görseli ${index + 1}`} loading="lazy" decoding="async" />
                 </button>
               ))}
             </div>
           </div>
           <div className="productInfo">
-            <p className="pillKicker">Kumaş pano</p>
+            <p className="pillKicker">Kumaş boru pano · Kumaş boru stand</p>
             <h1>{product.title}</h1>
             <p className="productLead">
-              Oxford taşıma çantalı kumaş pano; 25 mm alüminyum profil iskelet üzerine geçirilen
-              likralı kumaşa transfer baskı uygulanarak hazırlanan portatif tanıtım sistemidir.
+              {product.title} (kumaş boru stand); 25 mm alüminyum boru iskelet üzerine geçirilen
+              likralı kumaşa transfer baskı uygulanarak hazırlanan, Oxford taşıma çantalı portatif
+              kumaş backdrop ve tanıtım sistemidir.
             </p>
             <div className="productModelNav">
-              <strong>Diğer Kumaş Pano Ebatları</strong>
+              <strong>Diğer Kumaş Boru Pano Ebatları</strong>
               <div>
                 {boruPanoProducts.map((item) => (
                   <Link className={item.slug === product.slug ? "isSelected" : ""} href={`/kumas-boru-pano/${item.slug}`} key={item.slug}>
@@ -1464,7 +1462,7 @@ function SpiderProductDetails({ product }) {
 
 export function ModelsPage() {
   const models = [
-    ...boruPanoSizes.map((size) => [formatBoruSize(size), "Kumaş pano sistemi, Oxford taşıma çantası ile."]),
+    ...boruPanoSizes.map((size) => [formatBoruSize(size), "Kumaş boru pano sistemi, Oxford taşıma çantası ile."]),
     ...spiderProducts.map((product) => [`${product.title} - ${product.size} cm`, "Kumaş örümcek stand sistemi, Oxford taşıma çantası ile."])
   ];
 
@@ -1472,7 +1470,7 @@ export function ModelsPage() {
     <Shell>
       <section className="pageHead">
         <p className="kicker">Modeller ve Ölçüler</p>
-        <h1>Kumaş pano ve kumaş örümcek stand ölçüleri.</h1>
+        <h1>Kumaş boru pano ve kumaş backdrop ölçüleri.</h1>
       </section>
       <section className="section modelGrid">
         {models.map(([title, text]) => (
@@ -1493,11 +1491,11 @@ export function AboutPage() {
     <Shell>
       <section className="pageHead">
         <p className="kicker">Hakkımızda</p>
-        <h1>Kumaş pano ve kumaş örümcek stand sistemleri.</h1>
+        <h1>Kumaş stand, kumaş backdrop ve kumaş boru pano sistemleri.</h1>
         <p>
           KumasStand, Ankara merkezli olarak fuar, etkinlik, showroom ve mağaza alanları için portatif
-          kumaş pano ve kumaş örümcek stand sistemleri sunar. Ürünlerimiz alüminyum iskelet ve likralı
-          kumaş baskıdan oluşur, aletsiz kurulur ve Oxford taşıma çantasıyla taşınır.
+          kumaş stand, kumaş backdrop, kumaş boru stand ve kumaş boru pano sistemleri sunar. Ürünlerimiz
+          alüminyum iskelet ve likralı kumaş baskıdan oluşur, aletsiz kurulur ve Oxford taşıma çantasıyla taşınır.
         </p>
       </section>
       <Benefits />
@@ -1534,10 +1532,10 @@ export function MockupPage({ group = "all" }) {
   const [offsetX, setOffsetX] = useState(0);
   const [offsetY, setOffsetY] = useState(0);
   const selectedProduct = filteredProducts.find((product) => product.id === selectedId) || firstProduct;
-  const pageTitle = activeGroup === "spider" ? "Kumaş örümcek stand mockup hazırla." : "Kumaş pano mockup hazırla.";
+  const pageTitle = activeGroup === "spider" ? "Kumaş örümcek stand mockup hazırla." : "Kumaş boru pano mockup hazırla.";
   const pageText = activeGroup === "spider"
     ? "Kumaş örümcek stand modelleri için tasarım görselini yükle, seçilen ölçüde hızlı mockup önizlemesi al."
-    : "Kumaş pano ölçünü seç, tasarımını yükle ve doğru boş mockup yüzeyi üzerinde önizleme al.";
+    : "Kumaş boru pano ölçünü seç, tasarımını yükle ve doğru boş mockup yüzeyi üzerinde önizleme al.";
 
   function changeGroup(nextGroup) {
     const nextProducts = mockupProducts.filter((product) => product.group === nextGroup);
@@ -1684,7 +1682,7 @@ export function MockupPage({ group = "all" }) {
           <h1>{pageTitle}</h1>
           <p>{pageText}</p>
           <div className="mockupCategoryLinks">
-            <button className={activeGroup === "boru" ? "isActive" : ""} type="button" onClick={() => changeGroup("boru")}>Kumaş Pano</button>
+            <button className={activeGroup === "boru" ? "isActive" : ""} type="button" onClick={() => changeGroup("boru")}>Kumaş Boru Pano</button>
             <button className={activeGroup === "spider" ? "isActive" : ""} type="button" onClick={() => changeGroup("spider")}>Kumaş Örümcek Stand</button>
           </div>
         </div>
@@ -1782,15 +1780,15 @@ export function ContactPage() {
           <p className="kicker">Teklif iste</p>
           <h1>Ölçünüzü ve ürün tercihinizi gönderin.</h1>
           <p>
-            Kumaş Pano veya Kumaş Örümcek Stand için ürün tipi, ölçü ve kullanım tarihini paylaşmanız yeterli.
+            Kumaş Boru Pano veya Kumaş Örümcek Stand için ürün tipi, ölçü ve kullanım tarihini paylaşmanız yeterli.
           </p>
           <a className="primary" href={whatsappUrl}>WhatsApp ile Hızlı Teklif</a>
         </div>
         <form className="form">
           <label>Ad Soyad<input placeholder="Adınız" /></label>
           <label>Telefon<input placeholder="+90" /></label>
-          <label>Ürün<select defaultValue=""><option value="" disabled>Ürün seçin</option><option>85x200 Kumaş Pano</option><option>200x200 Kumaş Pano</option><option>600x243 Kumaş Pano</option><option>3x3 Kumaş Örümcek Stand</option><option>3x6 Kumaş Örümcek Stand</option><option>Kararsızım</option></select></label>
-          <label>Not<textarea rows="5" placeholder="Örn: 300x215 kumaş pano, fuar kullanımı, 2 hafta içinde gerekli" /></label>
+          <label>Ürün<select defaultValue=""><option value="" disabled>Ürün seçin</option><option>85x200 Kumaş Boru Pano</option><option>200x200 Kumaş Boru Pano</option><option>600x243 Kumaş Boru Pano</option><option>3x3 Kumaş Örümcek Stand</option><option>3x6 Kumaş Örümcek Stand</option><option>Kararsızım</option></select></label>
+          <label>Not<textarea rows="5" placeholder="Örn: 300x215 kumaş boru pano, fuar kullanımı, 2 hafta içinde gerekli" /></label>
           <button type="button">Teklif Talebi Gönder</button>
         </form>
       </section>
@@ -1937,14 +1935,14 @@ function Footer() {
     <footer className="footer">
       <div>
         <Link className="brand" href="/"><span className="brandIcon" /><strong>KUMAS<span>STAND</span></strong></Link>
-        <p>Kumaş pano ve kumaş örümcek stand sistemlerinde uzman, portatif display çözümleri.</p>
+        <p>Kumaş boru pano ve kumaş örümcek stand sistemlerinde uzman, portatif display çözümleri.</p>
         <a className="footerWhatsapp" href={whatsappUrl}>WhatsApp'a Yaz</a>
       </div>
       <div>
         <h3>Ürünler</h3>
-        <Link href="/kumas-boru-pano">Kumaş Pano</Link>
+        <Link href="/kumas-boru-pano">Kumaş Boru Pano</Link>
         <Link href="/kumas-orumcek-stand">Kumaş Örümcek Stand</Link>
-        <Link href="/kumas-boru-pano/85x200h">85x200 Kumaş Pano</Link>
+        <Link href="/kumas-boru-pano/85x200h">85x200 Kumaş Boru Pano</Link>
         <Link href="/kumas-orumcek-stand/3x3">3x3 Kumaş Örümcek Stand</Link>
         <Link href="/kumas-orumcek-stand/3x6">3x6 Kumaş Örümcek Stand</Link>
       </div>
